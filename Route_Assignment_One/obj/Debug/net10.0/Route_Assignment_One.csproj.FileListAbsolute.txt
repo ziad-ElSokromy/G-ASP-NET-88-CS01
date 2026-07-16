@@ -1,0 +1,14 @@
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\bin\Debug\net10.0\Route_Assignment_One.exe
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\bin\Debug\net10.0\Route_Assignment_One.deps.json
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\bin\Debug\net10.0\Route_Assignment_One.runtimeconfig.json
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\bin\Debug\net10.0\Route_Assignment_One.dll
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\bin\Debug\net10.0\Route_Assignment_One.pdb
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.AssemblyInfoInputs.cache
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.AssemblyInfo.cs
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.csproj.CoreCompileInputs.cache
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.dll
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\refint\Route_Assignment_One.dll
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.pdb
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\Route_Assignment_One.genruntimeconfig.cache
+C:\Users\el-bostan\source\repos\Route_Assignment_One\Route_Assignment_One\obj\Debug\net10.0\ref\Route_Assignment_One.dll
